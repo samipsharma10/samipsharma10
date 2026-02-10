@@ -1,7 +1,7 @@
-## Hi there 👋
+# Hi, I'm Samip 👋
 
-<!--
-**samipsharma10/samipsharma10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://visitor-badge.glitch.me/badge?page_id=samipsharma10.samipsharma10)
+
 
 Here are some ideas to get you started:
 
