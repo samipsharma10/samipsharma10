@@ -1,6 +1,7 @@
 # Hi, I'm Samip 👋
 
-![Profile Views](https://visitor-badge.glitch.me/badge?page_id=samipsharma10.samipsharma10)
+![Profile Views](https://komarev.com/ghpvc/?username=samipsharma10&color=blue)
+
 
 
 Here are some ideas to get you started:
